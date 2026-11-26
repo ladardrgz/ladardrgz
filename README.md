@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=23&pause=1000&color=0A66C2&center=true&vCenter=true&width=850&lines=Hola%2C+soy+Lada+Elizabet+Rodriguez;Software+Developer;Full+Stack+Development;Software+Architecture+%7C+Backend;Web+Applications+%7C+Database+Design;AI-Assisted+Software+Development" alt="Presentación profesional" />
@@ -31,7 +30,7 @@ Disponible para oportunidades presenciales, híbridas y remotas.
 
 ---
 
-## Sobre mí
+## 👩‍💻 Sobre mí
 
 Soy desarrolladora de software enfocada principalmente en el **desarrollo de aplicaciones web full stack, sistemas de gestión y soluciones digitales**.
 
@@ -45,7 +44,7 @@ Actualmente desarrollo **Nodo**, una plataforma de gestión para servicios técn
 
 ---
 
-## Áreas de desarrollo
+## 🧭 Áreas de desarrollo
 
 - Full Stack Development.
 - Frontend Development.
@@ -64,7 +63,7 @@ Actualmente desarrollo **Nodo**, una plataforma de gestión para servicios técn
 
 ---
 
-## Stack tecnológico principal
+## 🧰 Stack tecnológico principal
 
 <p>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
@@ -74,7 +73,7 @@ Actualmente desarrollo **Nodo**, una plataforma de gestión para servicios técn
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
   <img src="https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white" alt="Astro"/>
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge" alt="SQL"/>
+  <img src="assets/badges/sql-336791-for-the-badge.svg" alt="SQL"/>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
   <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/>
@@ -84,17 +83,17 @@ Actualmente desarrollo **Nodo**, una plataforma de gestión para servicios técn
 
 ---
 
-## Ingeniería de software
+## ⚙️ Ingeniería de software
 
-### Paradigmas de programación
+### 🧩 Paradigmas de programación
 
 <p>
-  <img src="https://img.shields.io/badge/Object_Oriented_Programming-34495E?style=flat-square" alt="POO"/>
-  <img src="https://img.shields.io/badge/Procedural_Programming-34495E?style=flat-square" alt="Programación procedural"/>
-  <img src="https://img.shields.io/badge/Declarative_Programming-34495E?style=flat-square" alt="Programación declarativa"/>
-  <img src="https://img.shields.io/badge/Functional_Programming_Concepts-34495E?style=flat-square" alt="Conceptos de programación funcional"/>
-  <img src="https://img.shields.io/badge/Asynchronous_Programming-34495E?style=flat-square" alt="Programación asíncrona"/>
-  <img src="https://img.shields.io/badge/Event_Driven_Programming-34495E?style=flat-square" alt="Programación orientada a eventos"/>
+  <img src="assets/badges/object-oriented-programming-34495e-flat-square.svg" alt="POO"/>
+  <img src="assets/badges/procedural-programming-34495e-flat-square.svg" alt="Programación procedural"/>
+  <img src="assets/badges/declarative-programming-34495e-flat-square.svg" alt="Programación declarativa"/>
+  <img src="assets/badges/functional-programming-concepts-34495e-flat-square.svg" alt="Conceptos de programación funcional"/>
+  <img src="assets/badges/asynchronous-programming-34495e-flat-square.svg" alt="Programación asíncrona"/>
+  <img src="assets/badges/event-driven-programming-34495e-flat-square.svg" alt="Programación orientada a eventos"/>
 </p>
 
 Aplico diferentes paradigmas y enfoques según las necesidades de cada proyecto:
@@ -107,15 +106,15 @@ Aplico diferentes paradigmas y enfoques según las necesidades de cada proyecto:
 - Programación orientada a eventos e interacciones de usuario.
 - Composición y reutilización de componentes.
 
-### Arquitecturas de software
+### 🏗️ Arquitecturas de software
 
 <p>
-  <img src="https://img.shields.io/badge/MVC-0A66C2?style=flat-square" alt="MVC"/>
-  <img src="https://img.shields.io/badge/Layered_Architecture-0A66C2?style=flat-square" alt="Arquitectura por capas"/>
-  <img src="https://img.shields.io/badge/Domain_Driven_Design_Concepts-0A66C2?style=flat-square" alt="Conceptos de DDD"/>
-  <img src="https://img.shields.io/badge/Modular_Architecture-0A66C2?style=flat-square" alt="Arquitectura modular"/>
-  <img src="https://img.shields.io/badge/Multi_Tenant-0A66C2?style=flat-square" alt="Multi Tenant"/>
-  <img src="https://img.shields.io/badge/Serverless-0A66C2?style=flat-square" alt="Serverless"/>
+  <img src="assets/badges/mvc-0a66c2-flat-square.svg" alt="MVC"/>
+  <img src="assets/badges/layered-architecture-0a66c2-flat-square.svg" alt="Arquitectura por capas"/>
+  <img src="assets/badges/domain-driven-design-concepts-0a66c2-flat-square.svg" alt="Conceptos de DDD"/>
+  <img src="assets/badges/modular-architecture-0a66c2-flat-square.svg" alt="Arquitectura modular"/>
+  <img src="assets/badges/multi-tenant-0a66c2-flat-square.svg" alt="Multi Tenant"/>
+  <img src="assets/badges/serverless-0a66c2-flat-square.svg" alt="Serverless"/>
 </p>
 
 - Arquitectura cliente-servidor.
@@ -131,7 +130,7 @@ Aplico diferentes paradigmas y enfoques según las necesidades de cada proyecto:
 - Generación estática de sitios (SSG).
 - Renderizado del lado del servidor (SSR).
 
-### Patrones y principios de diseño
+### 🧱 Patrones y principios de diseño
 
 - Repository Pattern.
 - Value Objects.
@@ -147,7 +146,7 @@ Aplico diferentes paradigmas y enfoques según las necesidades de cada proyecto:
 - Manejo de estados y transiciones.
 - Principios DRY, KISS y responsabilidad única.
 
-### Análisis y diseño de sistemas
+### 📐 Análisis y diseño de sistemas
 
 - Análisis de requerimientos funcionales y no funcionales.
 - Especificación de requisitos de software (SRS).
@@ -163,17 +162,17 @@ Aplico diferentes paradigmas y enfoques según las necesidades de cada proyecto:
 
 ---
 
-## APIs, protocolos e integraciones
+## 🔌 APIs, protocolos e integraciones
 
 <p>
-  <img src="https://img.shields.io/badge/REST_API-02569B?style=for-the-badge" alt="REST API"/>
-  <img src="https://img.shields.io/badge/HTTP%2FHTTPS-333333?style=for-the-badge" alt="HTTP HTTPS"/>
+  <img src="assets/badges/rest-api-02569b-for-the-badge.svg" alt="REST API"/>
+  <img src="assets/badges/http-https-333333-for-the-badge.svg" alt="HTTP HTTPS"/>
   <img src="https://img.shields.io/badge/Fetch_API-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="Fetch API"/>
   <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" alt="JSON"/>
-  <img src="https://img.shields.io/badge/RPC-4169E1?style=for-the-badge" alt="RPC"/>
-  <img src="https://img.shields.io/badge/Webhooks-6C47FF?style=for-the-badge" alt="Webhooks"/>
-  <img src="https://img.shields.io/badge/OAuth_2.0-EB5424?style=for-the-badge" alt="OAuth"/>
-  <img src="https://img.shields.io/badge/SMTP-555555?style=for-the-badge" alt="SMTP"/>
+  <img src="assets/badges/rpc-4169e1-for-the-badge.svg" alt="RPC"/>
+  <img src="assets/badges/webhooks-6c47ff-for-the-badge.svg" alt="Webhooks"/>
+  <img src="assets/badges/oauth-2-0-eb5424-for-the-badge.svg" alt="OAuth"/>
+  <img src="assets/badges/smtp-555555-for-the-badge.svg" alt="SMTP"/>
 </p>
 
 - Consumo e integración de APIs REST.
@@ -189,29 +188,29 @@ Aplico diferentes paradigmas y enfoques según las necesidades de cada proyecto:
 - Validación de solicitudes y respuestas.
 - Manejo de errores de integración.
 
-### Servicios y APIs utilizados en proyectos
+### 🔗 Servicios y APIs utilizados en proyectos
 
 | Servicio | Aplicación |
 |---|---|
-| Supabase Data API / PostgREST | Operaciones sobre bases de datos |
-| Supabase RPC | Ejecución de funciones de PostgreSQL |
-| Supabase Auth | Autenticación y sesiones |
-| Mercado Pago API y SDK | Procesamiento de pagos |
-| Mercado Pago Webhooks | Notificaciones de operaciones |
-| GitHub OAuth | Autenticación editorial |
-| Google OAuth | Integración de autenticación en desarrollo |
-| Cloudinary | Administración de recursos multimedia |
-| Cloudflare R2 / S3 API | Almacenamiento y backups |
-| Resend API | Notificaciones por correo |
-| PHPMailer | Envío de correos electrónicos |
-| Dompdf | Generación de comprobantes PDF |
+| <img src="https://img.shields.io/badge/Supabase_Data_API_%2F_PostgREST-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase Data API / PostgREST"/> | Operaciones sobre bases de datos |
+| <img src="https://img.shields.io/badge/Supabase_RPC-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase RPC"/> | Ejecución de funciones de PostgreSQL |
+| <img src="https://img.shields.io/badge/Supabase_Auth-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase Auth"/> | Autenticación y sesiones |
+| <img src="https://img.shields.io/badge/Mercado_Pago_API_y_SDK-00B1EA?style=flat-square&logo=mercadopago&logoColor=white" alt="Mercado Pago API y SDK"/> | Procesamiento de pagos |
+| <img src="https://img.shields.io/badge/Mercado_Pago_Webhooks-00B1EA?style=flat-square&logo=mercadopago&logoColor=white" alt="Mercado Pago Webhooks"/> | Notificaciones de operaciones |
+| <img src="https://img.shields.io/badge/GitHub_OAuth-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub OAuth"/> | Autenticación editorial |
+| <img src="https://img.shields.io/badge/Google_OAuth-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google OAuth"/> | Integración de autenticación en desarrollo |
+| <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" alt="Cloudinary"/> | Administración de recursos multimedia |
+| <img src="https://img.shields.io/badge/Cloudflare_R2_%2F_S3_API-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare R2 / S3 API"/> | Almacenamiento y backups |
+| <img src="https://img.shields.io/badge/Resend_API-000000?style=flat-square&logo=resend&logoColor=white" alt="Resend API"/> | Notificaciones por correo |
+| <img src="assets/badges/phpmailer-777bb4-flat-square.svg" alt="PHPMailer"/> | Envío de correos electrónicos |
+| <img src="assets/badges/dompdf-cc0000-flat-square.svg" alt="Dompdf"/> | Generación de comprobantes PDF |
 
 ---
 
-## Bases de datos e ingeniería de datos
+## 🗄️ Bases de datos e ingeniería de datos
 
 <p>
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge" alt="SQL"/>
+  <img src="assets/badges/sql-336791-for-the-badge.svg" alt="SQL"/>
   <img src="https://img.shields.io/badge/PL%2FpgSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PL/pgSQL"/>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
@@ -219,7 +218,7 @@ Aplico diferentes paradigmas y enfoques según las necesidades de cada proyecto:
   <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/>
 </p>
 
-### Modelado y administración de datos
+### 📊 Modelado y administración de datos
 
 - Diseño conceptual, lógico y físico de bases de datos.
 - Diagramas entidad-relación (DER/ERD).
@@ -244,16 +243,16 @@ Aplico diferentes paradigmas y enfoques según las necesidades de cada proyecto:
 
 ---
 
-## Seguridad de aplicaciones
+## 🔐 Seguridad de aplicaciones
 
 <p>
-  <img src="https://img.shields.io/badge/Authentication-34495E?style=flat-square" alt="Authentication"/>
-  <img src="https://img.shields.io/badge/Authorization-34495E?style=flat-square" alt="Authorization"/>
-  <img src="https://img.shields.io/badge/RBAC-34495E?style=flat-square" alt="RBAC"/>
-  <img src="https://img.shields.io/badge/RLS-34495E?style=flat-square" alt="RLS"/>
-  <img src="https://img.shields.io/badge/OAuth_2.0-34495E?style=flat-square" alt="OAuth"/>
-  <img src="https://img.shields.io/badge/Rate_Limiting-34495E?style=flat-square" alt="Rate Limiting"/>
-  <img src="https://img.shields.io/badge/Data_Validation-34495E?style=flat-square" alt="Validación"/>
+  <img src="assets/badges/authentication-34495e-flat-square.svg" alt="Authentication"/>
+  <img src="assets/badges/authorization-34495e-flat-square.svg" alt="Authorization"/>
+  <img src="assets/badges/rbac-34495e-flat-square.svg" alt="RBAC"/>
+  <img src="assets/badges/rls-34495e-flat-square.svg" alt="RLS"/>
+  <img src="assets/badges/oauth-2-0-34495e-flat-square.svg" alt="OAuth"/>
+  <img src="assets/badges/rate-limiting-34495e-flat-square.svg" alt="Rate Limiting"/>
+  <img src="assets/badges/data-validation-34495e-flat-square.svg" alt="Validación"/>
 </p>
 
 - Autenticación y autorización.
@@ -275,7 +274,7 @@ Aplico diferentes paradigmas y enfoques según las necesidades de cada proyecto:
 
 ---
 
-## Testing y calidad de software
+## 🧪 Testing y calidad de software
 
 <p>
   <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest"/>
@@ -301,7 +300,7 @@ Aplico diferentes paradigmas y enfoques según las necesidades de cada proyecto:
 
 ---
 
-## Cloud, infraestructura y automatización
+## ☁️ Cloud, infraestructura y automatización
 
 <p>
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
@@ -328,9 +327,9 @@ Aplico diferentes paradigmas y enfoques según las necesidades de cada proyecto:
 
 ---
 
-# Proyectos destacados
+# 📂 Proyectos destacados
 
-## 01. Nodo
+## 🛠️ 01. Nodo
 
 ### Plataforma de gestión para servicios técnicos
 
@@ -340,7 +339,7 @@ Aplicación web full stack diseñada para digitalizar y centralizar el ciclo de 
 
 La plataforma utiliza una arquitectura multiusuario y multi-organización, orientada a permitir que diferentes talleres administren sus operaciones y datos de manera independiente.
 
-### Alcance implementado y en evolución
+### 🚧 Alcance implementado y en evolución
 
 - Gestión de organizaciones, usuarios, roles y permisos.
 - Configuración inicial por organización.
@@ -360,7 +359,7 @@ La plataforma utiliza una arquitectura multiusuario y multi-organización, orien
 
 Las etapas de diagnóstico, presupuesto, consumo de inventario, cobro, entrega y seguimiento se encuentran en distintos niveles de implementación y consolidación.
 
-### Arquitectura
+### 🏗️ Arquitectura
 
     Presentation
          ↓
@@ -372,7 +371,7 @@ Las etapas de diagnóstico, presupuesto, consumo de inventario, cobro, entrega y
 
 Separación de responsabilidades, casos de uso, entidades de dominio, objetos de valor, contratos de repositorio e implementación de operaciones mediante Supabase RPC y PostgreSQL.
 
-### Stack
+### 🧰 Stack
 
 <p>
   <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
@@ -380,7 +379,7 @@ Separación de responsabilidades, casos de uso, entidades de dominio, objetos de
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
   <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase"/>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/PL%2FpgSQL-4169E1?style=flat-square" alt="PL/pgSQL"/>
+  <img src="https://img.shields.io/badge/PL%2FpgSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PL/pgSQL"/>
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
   <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" alt="Zod"/>
   <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest"/>
@@ -399,7 +398,7 @@ Separación de responsabilidades, casos de uso, entidades de dominio, objetos de
 
 ---
 
-## 02. FormoStock
+## 📦 02. FormoStock
 
 ### Punto de venta y gestión de inventario
 
@@ -407,7 +406,7 @@ Sistema web POS orientado a la administración de operaciones comerciales relaci
 
 Fue mi primer proyecto completo de software, abarcando desde el análisis de requisitos hasta el diseño de la base de datos, implementación y validación funcional.
 
-### Funcionalidades
+### 📋 Funcionalidades
 
 - Gestión de ventas y productos.
 - Control de inventario.
@@ -422,7 +421,7 @@ Fue mi primer proyecto completo de software, abarcando desde el análisis de req
 - Roles y permisos.
 - Trazabilidad de operaciones.
 
-### Stack
+### 🧰 Stack
 
 <p>
   <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP"/>
@@ -439,7 +438,7 @@ Fue mi primer proyecto completo de software, abarcando desde el análisis de req
 
 ---
 
-## 03. BeautySystem
+## 🛒 03. BeautySystem
 
 ### Gestión comercial y comercio electrónico
 
@@ -447,7 +446,7 @@ Aplicación web para la comercialización de productos de belleza, combinando e-
 
 Desarrollada mediante una arquitectura MVC personalizada en PHP, sin depender de un framework de desarrollo.
 
-### Funcionalidades
+### 📋 Funcionalidades
 
 - Dashboard de administración.
 - Dashboard de clientes.
@@ -465,16 +464,16 @@ Desarrollada mediante una arquitectura MVC personalizada en PHP, sin depender de
 - Reportes y auditoría.
 - Registro y activación de cuentas.
 
-### Stack
+### 🧰 Stack
 
 <p>
   <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP"/>
-  <img src="https://img.shields.io/badge/MVC-34495E?style=flat-square" alt="MVC"/>
+  <img src="assets/badges/mvc-34495e-flat-square.svg" alt="MVC"/>
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
   <img src="https://img.shields.io/badge/Mercado_Pago-00B1EA?style=flat-square&logo=mercadopago&logoColor=white" alt="Mercado Pago"/>
-  <img src="https://img.shields.io/badge/PHPMailer-777BB4?style=flat-square" alt="PHPMailer"/>
-  <img src="https://img.shields.io/badge/Dompdf-CC0000?style=flat-square" alt="Dompdf"/>
+  <img src="assets/badges/phpmailer-777bb4-flat-square.svg" alt="PHPMailer"/>
+  <img src="assets/badges/dompdf-cc0000-flat-square.svg" alt="Dompdf"/>
   <img src="https://img.shields.io/badge/Composer-885630?style=flat-square&logo=composer&logoColor=white" alt="Composer"/>
 </p>
 
@@ -486,7 +485,7 @@ Desarrollada mediante una arquitectura MVC personalizada en PHP, sin depender de
 
 ---
 
-## 04. ISSRC Web
+## 🏫 04. ISSRC Web
 
 ### Plataforma web institucional
 
@@ -496,7 +495,7 @@ Plataforma web para el Instituto Superior de Sanidad Prof. Dr. Ramón Carrillo, 
 
 Centraliza información institucional, oferta académica, orientación para ingresantes, noticias y canales de comunicación.
 
-### Funcionalidades
+### 📋 Funcionalidades
 
 - Sitio institucional responsive.
 - Gestión de noticias y publicaciones.
@@ -514,14 +513,14 @@ Centraliza información institucional, oferta académica, orientación para ingr
 - Pipeline de calidad con GitHub Actions.
 - Automatización de backups hacia Cloudflare R2.
 
-### Stack
+### 🧰 Stack
 
 <p>
   <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white" alt="Astro"/>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/Decap_CMS-FF0082?style=flat-square" alt="Decap CMS"/>
+  <img src="https://img.shields.io/badge/Decap_CMS-FF0082?style=flat-square&logo=decapcms&logoColor=white" alt="Decap CMS"/>
   <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" alt="Cloudinary"/>
-  <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Workers"/>
+  <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white" alt="Cloudflare Workers"/>
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
 </p>
 
@@ -539,13 +538,13 @@ La publicación institucional definitiva y la configuración operativa de determ
 
 ---
 
-## 05. FastFoodSystem
+## 🍽️ 05. FastFoodSystem
 
 ### Sistema de gestión gastronómica
 
 Prototipo funcional de una aplicación web orientada a la gestión de negocios gastronómicos.
 
-### Funcionalidades implementadas
+### ✅ Funcionalidades implementadas
 
 - Registro e inicio de sesión.
 - Administración de usuarios.
@@ -554,7 +553,7 @@ Prototipo funcional de una aplicación web orientada a la gestión de negocios g
 - Paneles diferenciados por tipo de usuario.
 - Separación entre área pública y privada.
 
-### Módulos prototipados
+### 🧩 Módulos prototipados
 
 - Ventas.
 - Pedidos.
@@ -575,39 +574,39 @@ Prototipo funcional de una aplicación web orientada a la gestión de negocios g
 
 ---
 
-## Otros proyectos web
+## 🌐 Otros proyectos web
 
 | Proyecto | Tecnologías | Repositorio |
 |---|---|---|
-| Jack Motos Formosa | Astro, TypeScript, Tailwind CSS | [Ver proyecto](https://github.com/ladardrgz/jack-motos-fsa) |
-| CR Belleza Integral | HTML, JavaScript, Cloudflare | [Ver proyecto](https://github.com/ladardrgz/cr-belleza-integral) |
-| Plena Salud y Belleza | HTML, CSS, JavaScript | [Ver proyecto](https://github.com/ladardrgz/plena-salud-belleza) |
-| Digital Visibility Project | HTML, CSS, JavaScript | [Ver proyecto](https://github.com/ladardrgz/digital_visibility_project) |
-| Portfolio profesional | Astro, TypeScript, CSS | [Ver proyecto](https://github.com/ladardrgz/ladaergz-portfolio) |
+| 🏍️ Jack Motos Formosa | <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white" alt="Astro"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/> | [Ver proyecto](https://github.com/ladardrgz/jack-motos-fsa) |
+| 💆 CR Belleza Integral | <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/> <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare"/> | [Ver proyecto](https://github.com/ladardrgz/cr-belleza-integral) |
+| 🌿 Plena Salud y Belleza | <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML"/> <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/> | [Ver proyecto](https://github.com/ladardrgz/plena-salud-belleza) |
+| 🌐 Digital Visibility Project | <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML"/> <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/> | [Ver proyecto](https://github.com/ladardrgz/digital_visibility_project) |
+| 💻 Portfolio profesional | <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white" alt="Astro"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS"/> | [Ver proyecto](https://github.com/ladardrgz/ladaergz-portfolio) |
 
 ---
 
-## Tecnologías y herramientas
+## 🧰 Tecnologías y herramientas
 
 <details>
-<summary><strong>Ver ecosistema tecnológico completo</strong></summary>
+<summary><strong>🧰 Ver ecosistema tecnológico completo</strong></summary>
 
 <br/>
 
-### Lenguajes de programación y consultas
+### 💻 Lenguajes de programación y consultas
 
 <p>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge" alt="SQL"/>
+  <img src="assets/badges/sql-336791-for-the-badge.svg" alt="SQL"/>
   <img src="https://img.shields.io/badge/PL%2FpgSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PL/pgSQL"/>
 </p>
 
 Python aplicado principalmente a scripting y automatización de documentación.
 
-### Marcado, estilos y formatos
+### 📝 Marcado, estilos y formatos
 
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
@@ -615,10 +614,10 @@ Python aplicado principalmente a scripting y automatización de documentación.
   <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" alt="JSON"/>
   <img src="https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white" alt="YAML"/>
   <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown"/>
-  <img src="https://img.shields.io/badge/XML-005A9C?style=for-the-badge" alt="XML"/>
+  <img src="assets/badges/xml-005a9c-for-the-badge.svg" alt="XML"/>
 </p>
 
-### Frontend, frameworks y librerías
+### 🖥️ Frontend, frameworks y librerías
 
 <p>
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/>
@@ -626,20 +625,20 @@ Python aplicado principalmente a scripting y automatización de documentación.
   <img src="https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white" alt="Astro"/>
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
   <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap"/>
-  <img src="https://img.shields.io/badge/Lucide-F56565?style=for-the-badge" alt="Lucide"/>
+  <img src="https://img.shields.io/badge/Lucide-F56565?style=for-the-badge&logo=lucide&logoColor=white" alt="Lucide"/>
 </p>
 
-### Backend y runtime
+### ⚙️ Backend y runtime
 
 <p>
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
-  <img src="https://img.shields.io/badge/PDO-777BB4?style=for-the-badge" alt="PDO"/>
-  <img src="https://img.shields.io/badge/PostgREST-4169E1?style=for-the-badge" alt="PostgREST"/>
+  <img src="https://img.shields.io/badge/PDO-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PDO"/>
+  <img src="assets/badges/postgrest-4169e1-for-the-badge.svg" alt="PostgREST"/>
   <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/>
 </p>
 
-### Bases de datos
+### 🗄️ Bases de datos
 
 <p>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
@@ -647,14 +646,14 @@ Python aplicado principalmente a scripting y automatización de documentación.
   <img src="https://img.shields.io/badge/MySQL_Workbench-00758F?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL Workbench"/>
 </p>
 
-### CMS y gestión de contenido
+### 📰 CMS y gestión de contenido
 
 <p>
-  <img src="https://img.shields.io/badge/Decap_CMS-FF0082?style=for-the-badge" alt="Decap CMS"/>
+  <img src="https://img.shields.io/badge/Decap_CMS-FF0082?style=for-the-badge&logo=decapcms&logoColor=white" alt="Decap CMS"/>
   <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Cloudinary"/>
 </p>
 
-### Testing, validación y calidad
+### 🧪 Testing, validación y calidad
 
 <p>
   <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest"/>
@@ -663,7 +662,7 @@ Python aplicado principalmente a scripting y automatización de documentación.
   <img src="https://img.shields.io/badge/Node.js_Test_Runner-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js Test Runner"/>
 </p>
 
-### Cloud e infraestructura
+### ☁️ Cloud e infraestructura
 
 <p>
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
@@ -671,10 +670,10 @@ Python aplicado principalmente a scripting y automatización de documentación.
   <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflareworkers&logoColor=white" alt="Cloudflare Workers"/>
   <img src="https://img.shields.io/badge/Cloudflare_R2-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare R2"/>
   <img src="https://img.shields.io/badge/Wrangler-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Wrangler"/>
-  <img src="https://img.shields.io/badge/S3_Compatible_API-569A31?style=for-the-badge" alt="S3 API"/>
+  <img src="assets/badges/s3-compatible-api-569a31-for-the-badge.svg" alt="S3 API"/>
 </p>
 
-### Control de versiones y automatización
+### 🔀 Control de versiones y automatización
 
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
@@ -685,13 +684,13 @@ Python aplicado principalmente a scripting y automatización de documentación.
   <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" alt="XAMPP"/>
 </p>
 
-### Tecnologías complementarias
+### 🧩 Tecnologías complementarias
 
 Herramientas y tecnologías de mi ecosistema de aprendizaje y desarrollo, no necesariamente utilizadas en todos mis repositorios públicos.
 
 <p>
   <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel"/>
-  <img src="https://img.shields.io/badge/Inertia.js-9553E9?style=for-the-badge" alt="Inertia.js"/>
+  <img src="https://img.shields.io/badge/Inertia.js-9553E9?style=for-the-badge&logo=inertia&logoColor=white" alt="Inertia.js"/>
   <img src="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white" alt="jQuery"/>
   <img src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white" alt="Sass"/>
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
@@ -699,16 +698,16 @@ Herramientas y tecnologías de mi ecosistema de aprendizaje y desarrollo, no nec
   <img src="https://img.shields.io/badge/Nextcloud-0082C9?style=for-the-badge&logo=nextcloud&logoColor=white" alt="Nextcloud"/>
 </p>
 
-### Terminal y línea de comandos
+### ⌨️ Terminal y línea de comandos
 
 <p>
-  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge" alt="PowerShell"/>
+  <img src="assets/badges/powershell-5391fe-for-the-badge.svg" alt="PowerShell"/>
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"/>
-  <img src="https://img.shields.io/badge/Windows_Terminal-4D4D4D?style=for-the-badge" alt="Windows Terminal"/>
-  <img src="https://img.shields.io/badge/CMD-000000?style=for-the-badge" alt="CMD"/>
+  <img src="assets/badges/windows-terminal-4d4d4d-for-the-badge.svg" alt="Windows Terminal"/>
+  <img src="assets/badges/cmd-000000-for-the-badge.svg" alt="CMD"/>
 </p>
 
-### Sistemas operativos
+### 🖥️ Sistemas operativos
 
 <p>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
@@ -716,18 +715,18 @@ Herramientas y tecnologías de mi ecosistema de aprendizaje y desarrollo, no nec
   <img src="https://img.shields.io/badge/Ubuntu_Server-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu Server"/>
   <img src="https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white" alt="Fedora"/>
   <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux"/>
-  <img src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge" alt="Windows"/>
+  <img src="assets/badges/windows-0078d4-for-the-badge.svg" alt="Windows"/>
 </p>
 
-### IDEs y editores
+### ✏️ IDEs y editores
 
 <p>
-  <img src="https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge" alt="Visual Studio Code"/>
+  <img src="assets/badges/visual-studio-code-007acc-for-the-badge.svg" alt="Visual Studio Code"/>
   <img src="https://img.shields.io/badge/Sublime_Text-FF9800?style=for-the-badge&logo=sublimetext&logoColor=white" alt="Sublime Text"/>
   <img src="https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white" alt="PyCharm"/>
 </p>
 
-### Organización y productividad
+### 📋 Organización y productividad
 
 <p>
   <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Notion"/>
@@ -739,20 +738,20 @@ Herramientas y tecnologías de mi ecosistema de aprendizaje y desarrollo, no nec
 
 ---
 
-## Desarrollo asistido por inteligencia artificial
+## 🤖 Desarrollo asistido por inteligencia artificial
 
 Integro herramientas de inteligencia artificial como parte de mi flujo de ingeniería para aumentar la productividad, explorar alternativas y reducir tiempos de iteración, sin delegar la validación técnica ni la responsabilidad sobre el resultado final.
 
 <p>
-  <img src="https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT"/>
-  <img src="https://img.shields.io/badge/OpenAI_Codex-000000?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI Codex"/>
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude"/>
+  <img src="assets/badges/chatgpt-74aa9c-for-the-badge.svg" alt="ChatGPT"/>
+  <img src="assets/badges/openai-codex-000000-for-the-badge.svg" alt="OpenAI Codex"/>
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude"/>
   <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"/>
-  <img src="https://img.shields.io/badge/Lovable-FF6B6B?style=for-the-badge" alt="Lovable"/>
+  <img src="assets/badges/lovable-ff6b6b-for-the-badge.svg" alt="Lovable"/>
   <img src="https://img.shields.io/badge/Replit-F26207?style=for-the-badge&logo=replit&logoColor=white" alt="Replit"/>
 </p>
 
-### Aplicaciones dentro de mi flujo de desarrollo
+### 🛠️ Aplicaciones dentro de mi flujo de desarrollo
 
 - Investigación técnica.
 - Análisis de requerimientos.
@@ -775,43 +774,43 @@ La inteligencia artificial es una herramienta dentro del proceso de desarrollo, 
 
 ---
 
-## Mi proceso de desarrollo
+## 🔄 Mi proceso de desarrollo
 
-### 01. Análisis
+### 🔎 01. Análisis
 
 Identifico necesidades, actores, reglas de negocio, restricciones, casos límite y objetivos del sistema.
 
-### 02. Diseño
+### 📐 02. Diseño
 
 Defino interfaces, flujos de usuario, modelos de datos y responsabilidades.
 
-### 03. Arquitectura
+### 🏗️ 03. Arquitectura
 
 Selecciono tecnologías según el contexto y organizo las responsabilidades de frontend, backend, datos, autenticación y servicios externos.
 
-### 04. Implementación
+### 💻 04. Implementación
 
 Desarrollo progresivamente, priorizando la consistencia, modularidad, reutilización y claridad del código.
 
-### 05. Validación
+### ✅ 05. Validación
 
 Compruebo no solamente el flujo esperado, sino también los errores, estados inválidos, permisos, excepciones y restricciones.
 
-### 06. Seguridad
+### 🔐 06. Seguridad
 
 Reviso el acceso a los datos, las validaciones, las operaciones sensibles y los límites de responsabilidad de cada usuario.
 
-### 07. Despliegue
+### 🚀 07. Despliegue
 
 Configuro el entorno de ejecución, las dependencias y los servicios necesarios para publicar la aplicación.
 
-### 08. Documentación e iteración
+### 📝 08. Documentación e iteración
 
 Registro las decisiones técnicas, versiono los cambios y continúo refinando la solución según las necesidades del proyecto.
 
 ---
 
-## Áreas de interés y aprendizaje
+## 📚 Áreas de interés y aprendizaje
 
 - Backend Engineering.
 - Software Architecture.
@@ -833,7 +832,7 @@ Registro las decisiones técnicas, versiono los cambios y continúo refinando la
 
 ---
 
-## Objetivo profesional
+## 🎯 Objetivo profesional
 
 Busco mi primera experiencia profesional dentro de un equipo de desarrollo donde pueda aportar capacidad de análisis, resolución de problemas y construcción de software mientras continúo creciendo técnicamente.
 
@@ -860,15 +859,5 @@ Mi trabajo es diseñar todo lo que viene después.
 **Lada Elizabet Rodriguez**
 
 Software Developer | Argentina
-
-</div>
-
-## Contacto
-
-<div align="center">
-
-<a href="https://github.com/ladardrgz">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
 
 </div>

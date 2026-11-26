@@ -1,19 +1,30 @@
+
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?color=0A66C2&center=true&vCenter=true&lines=Hola,+soy+Lada+Elizabet+Rodriguez;Desarrolladora+de+Software;Full+Stack+Developer;Next.js+%7C+React+%7C+TypeScript;Laravel+%7C+PHP+%7C+PostgreSQL;AI-Assisted+Development" alt="Presentación profesional" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=23&pause=1000&color=0A66C2&center=true&vCenter=true&width=850&lines=Hola%2C+soy+Lada+Elizabet+Rodriguez;Software+Developer;Full+Stack+Development;Software+Architecture+%7C+Backend;Web+Applications+%7C+Database+Design;AI-Assisted+Software+Development" alt="Presentación profesional" />
 
 <br/><br/>
 
-### Desarrolladora de Software · Full Stack Developer
+# Lada Elizabet Rodriguez
 
-Desarrollo **aplicaciones web, sistemas de gestión y soluciones digitales** orientadas a resolver problemas reales de usuarios y negocios.
+### Software Developer | Full Stack & Web Applications
 
-🇦🇷 Argentina · Disponible para oportunidades remotas y presenciales
+**Detrás de cada clic, diseño todas las posibilidades.**
+
+Desarrollo aplicaciones web, sistemas de gestión y soluciones digitales orientadas a resolver problemas reales de usuarios, organizaciones y negocios.
+
+📍 Formosa Capital, Argentina
+
+Disponible para oportunidades presenciales, híbridas y remotas.
 
 <br/>
 
 <a href="https://github.com/ladardrgz">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+
+<a href="https://github.com/ladardrgz?tab=repositories">
+  <img src="https://img.shields.io/badge/Mis_proyectos-0A66C2?style=for-the-badge&logo=github&logoColor=white" alt="Proyectos"/>
 </a>
 
 </div>
@@ -22,310 +33,835 @@ Desarrollo **aplicaciones web, sistemas de gestión y soluciones digitales** ori
 
 ## Sobre mí
 
-Soy desarrolladora de software enfocada principalmente en el **desarrollo web full stack**.
+Soy desarrolladora de software enfocada principalmente en el **desarrollo de aplicaciones web full stack, sistemas de gestión y soluciones digitales**.
 
-Trabajo entendiendo el ciclo completo de una aplicación: análisis del problema, requerimientos, experiencia de usuario, lógica de negocio, modelado de datos, implementación, validaciones, seguridad, pruebas, control de versiones y despliegue.
+Trabajo considerando el ciclo completo de una aplicación: análisis de requerimientos, diseño de interfaces, arquitectura, lógica de negocio, modelado de datos, implementación, validaciones, seguridad, pruebas, documentación, control de versiones y despliegue.
 
-Me interesa especialmente construir sistemas que contemplen situaciones reales y no únicamente el *happy path*: errores de usuario, estados inconsistentes, permisos, excepciones, trazabilidad y flujos completos de operación.
+No pienso solamente en lo que debe suceder, sino también en todo lo que podría suceder.
 
-Actualmente estoy desarrollando **Nodo**, una plataforma de gestión para servicios técnicos con arquitectura multiusuario y multi-organización.
+Me interesa construir sistemas que contemplen situaciones reales y no únicamente el *happy path*: errores de usuario, estados inconsistentes, permisos, excepciones, restricciones, trazabilidad y flujos completos de operación.
+
+Actualmente desarrollo **Nodo**, una plataforma de gestión para servicios técnicos con arquitectura multiusuario y multi-organización.
 
 ---
 
-## Stack principal
+## Áreas de desarrollo
+
+- Full Stack Development.
+- Frontend Development.
+- Backend Development.
+- Software Architecture.
+- Database Design.
+- Business Software.
+- Web Applications.
+- API Integration.
+- Cloud Computing y Serverless.
+- Software Testing.
+- Process Automation.
+- Application Security.
+- Technical Documentation.
+- AI-Assisted Development.
+
+---
+
+## Stack tecnológico principal
 
 <p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
+  <img src="https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white" alt="Astro"/>
+  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge" alt="SQL"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/>
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
 </p>
 
 ---
 
-## ¿Qué desarrollo?
+## Ingeniería de software
 
-* Aplicaciones y sistemas web **full stack**.
-* Sistemas de gestión para operaciones comerciales y administrativas.
-* Interfaces responsive orientadas a la experiencia del usuario.
-* Modelos de datos y bases de datos relacionales.
-* Autenticación, autorización, roles y permisos.
-* Flujos de negocio con múltiples estados y validaciones.
-* Integraciones entre frontend, backend y servicios externos.
-* Aplicaciones multiusuario y arquitecturas multi-organización.
-* Despliegue y configuración de aplicaciones web.
-* Prototipos funcionales y evolución progresiva hacia sistemas completos.
+### Paradigmas de programación
+
+<p>
+  <img src="https://img.shields.io/badge/Object_Oriented_Programming-34495E?style=flat-square" alt="POO"/>
+  <img src="https://img.shields.io/badge/Procedural_Programming-34495E?style=flat-square" alt="Programación procedural"/>
+  <img src="https://img.shields.io/badge/Declarative_Programming-34495E?style=flat-square" alt="Programación declarativa"/>
+  <img src="https://img.shields.io/badge/Functional_Programming_Concepts-34495E?style=flat-square" alt="Conceptos de programación funcional"/>
+  <img src="https://img.shields.io/badge/Asynchronous_Programming-34495E?style=flat-square" alt="Programación asíncrona"/>
+  <img src="https://img.shields.io/badge/Event_Driven_Programming-34495E?style=flat-square" alt="Programación orientada a eventos"/>
+</p>
+
+Aplico diferentes paradigmas y enfoques según las necesidades de cada proyecto:
+
+- Programación orientada a objetos mediante clases, interfaces y encapsulamiento.
+- Programación procedural para procedimientos y operaciones específicas.
+- Programación declarativa mediante React y SQL.
+- Conceptos de programación funcional e inmutabilidad.
+- Programación asíncrona mediante Promises y async/await.
+- Programación orientada a eventos e interacciones de usuario.
+- Composición y reutilización de componentes.
+
+### Arquitecturas de software
+
+<p>
+  <img src="https://img.shields.io/badge/MVC-0A66C2?style=flat-square" alt="MVC"/>
+  <img src="https://img.shields.io/badge/Layered_Architecture-0A66C2?style=flat-square" alt="Arquitectura por capas"/>
+  <img src="https://img.shields.io/badge/Domain_Driven_Design_Concepts-0A66C2?style=flat-square" alt="Conceptos de DDD"/>
+  <img src="https://img.shields.io/badge/Modular_Architecture-0A66C2?style=flat-square" alt="Arquitectura modular"/>
+  <img src="https://img.shields.io/badge/Multi_Tenant-0A66C2?style=flat-square" alt="Multi Tenant"/>
+  <img src="https://img.shields.io/badge/Serverless-0A66C2?style=flat-square" alt="Serverless"/>
+</p>
+
+- Arquitectura cliente-servidor.
+- Arquitectura MVC (Model-View-Controller).
+- Arquitectura modular.
+- Arquitectura por capas.
+- Separación de presentación, aplicación, dominio e infraestructura.
+- Conceptos de Clean Architecture y Domain-Driven Design (DDD).
+- Arquitecturas multiusuario y multi-organización.
+- Component-Based Architecture.
+- Backend as a Service (BaaS).
+- Arquitecturas serverless.
+- Generación estática de sitios (SSG).
+- Renderizado del lado del servidor (SSR).
+
+### Patrones y principios de diseño
+
+- Repository Pattern.
+- Value Objects.
+- Domain Entities.
+- Use Cases.
+- Data Mappers.
+- Dependency Inversion.
+- Encapsulación de reglas de negocio.
+- Separación de responsabilidades (SoC).
+- Reutilización de componentes.
+- Contratos e interfaces.
+- Invariantes de dominio.
+- Manejo de estados y transiciones.
+- Principios DRY, KISS y responsabilidad única.
+
+### Análisis y diseño de sistemas
+
+- Análisis de requerimientos funcionales y no funcionales.
+- Especificación de requisitos de software (SRS).
+- Identificación de actores y responsabilidades.
+- Diseño de casos de uso.
+- Modelado de procesos de negocio.
+- Modelado de datos y relaciones.
+- Diseño de interfaces y flujos de usuario.
+- Identificación de casos límite.
+- Validación de reglas de negocio.
+- Documentación técnica y funcional.
+- Desarrollo de MVP y prototipos funcionales.
+
+---
+
+## APIs, protocolos e integraciones
+
+<p>
+  <img src="https://img.shields.io/badge/REST_API-02569B?style=for-the-badge" alt="REST API"/>
+  <img src="https://img.shields.io/badge/HTTP%2FHTTPS-333333?style=for-the-badge" alt="HTTP HTTPS"/>
+  <img src="https://img.shields.io/badge/Fetch_API-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="Fetch API"/>
+  <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" alt="JSON"/>
+  <img src="https://img.shields.io/badge/RPC-4169E1?style=for-the-badge" alt="RPC"/>
+  <img src="https://img.shields.io/badge/Webhooks-6C47FF?style=for-the-badge" alt="Webhooks"/>
+  <img src="https://img.shields.io/badge/OAuth_2.0-EB5424?style=for-the-badge" alt="OAuth"/>
+  <img src="https://img.shields.io/badge/SMTP-555555?style=for-the-badge" alt="SMTP"/>
+</p>
+
+- Consumo e integración de APIs REST.
+- Desarrollo de endpoints internos.
+- Next.js Route Handlers.
+- Next.js Server Actions.
+- HTTP requests y responses.
+- Métodos HTTP y códigos de estado.
+- Intercambio de información mediante JSON.
+- Procesamiento de webhooks.
+- Integración de SDK externos.
+- Remote Procedure Calls (RPC).
+- Validación de solicitudes y respuestas.
+- Manejo de errores de integración.
+
+### Servicios y APIs utilizados en proyectos
+
+| Servicio | Aplicación |
+|---|---|
+| Supabase Data API / PostgREST | Operaciones sobre bases de datos |
+| Supabase RPC | Ejecución de funciones de PostgreSQL |
+| Supabase Auth | Autenticación y sesiones |
+| Mercado Pago API y SDK | Procesamiento de pagos |
+| Mercado Pago Webhooks | Notificaciones de operaciones |
+| GitHub OAuth | Autenticación editorial |
+| Google OAuth | Integración de autenticación en desarrollo |
+| Cloudinary | Administración de recursos multimedia |
+| Cloudflare R2 / S3 API | Almacenamiento y backups |
+| Resend API | Notificaciones por correo |
+| PHPMailer | Envío de correos electrónicos |
+| Dompdf | Generación de comprobantes PDF |
+
+---
+
+## Bases de datos e ingeniería de datos
+
+<p>
+  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge" alt="SQL"/>
+  <img src="https://img.shields.io/badge/PL%2FpgSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PL/pgSQL"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/MySQL_Workbench-00758F?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL Workbench"/>
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/>
+</p>
+
+### Modelado y administración de datos
+
+- Diseño conceptual, lógico y físico de bases de datos.
+- Diagramas entidad-relación (DER/ERD).
+- Bases de datos relacionales.
+- Normalización.
+- Claves primarias y foráneas.
+- Relaciones entre entidades.
+- Integridad referencial.
+- Restricciones de datos.
+- Índices y consultas relacionales.
+- Operaciones CRUD.
+- JOINs, filtros y agregaciones.
+- Funciones SQL y PL/pgSQL.
+- Triggers.
+- Transacciones.
+- Migraciones y evolución de esquemas.
+- Datos iniciales y catálogos maestros.
+- Diccionarios de datos.
+- Historial y auditoría de operaciones.
+- Políticas de acceso a nivel de filas.
+- Aislamiento de información entre organizaciones.
+
+---
+
+## Seguridad de aplicaciones
+
+<p>
+  <img src="https://img.shields.io/badge/Authentication-34495E?style=flat-square" alt="Authentication"/>
+  <img src="https://img.shields.io/badge/Authorization-34495E?style=flat-square" alt="Authorization"/>
+  <img src="https://img.shields.io/badge/RBAC-34495E?style=flat-square" alt="RBAC"/>
+  <img src="https://img.shields.io/badge/RLS-34495E?style=flat-square" alt="RLS"/>
+  <img src="https://img.shields.io/badge/OAuth_2.0-34495E?style=flat-square" alt="OAuth"/>
+  <img src="https://img.shields.io/badge/Rate_Limiting-34495E?style=flat-square" alt="Rate Limiting"/>
+  <img src="https://img.shields.io/badge/Data_Validation-34495E?style=flat-square" alt="Validación"/>
+</p>
+
+- Autenticación y autorización.
+- Gestión de sesiones.
+- Role-Based Access Control (RBAC).
+- Row-Level Security (RLS).
+- Gestión de roles y permisos.
+- Hashing de contraseñas.
+- Variables de entorno y configuración de credenciales.
+- Validaciones en cliente y servidor.
+- Consultas preparadas mediante PDO.
+- Rate limiting.
+- Protección de rutas y operaciones sensibles.
+- Encabezados de seguridad.
+- Control de redirecciones.
+- Aislamiento de datos multi-organización.
+- Registro y auditoría de operaciones.
+- Cifrado y verificación de integridad de copias de seguridad.
+
+---
+
+## Testing y calidad de software
+
+<p>
+  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest"/>
+  <img src="https://img.shields.io/badge/Node.js_Test_Runner-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js Test Runner"/>
+  <img src="https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white" alt="Zod"/>
+  <img src="https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white" alt="ESLint"/>
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+</p>
+
+- Pruebas unitarias y automatizadas.
+- Validación funcional de aplicaciones.
+- Pruebas de reglas de negocio.
+- Validación de formularios y esquemas.
+- Pruebas de autenticación y seguridad.
+- Comprobación de estados y transiciones.
+- Validación de contenido.
+- Validación de tipos.
+- Análisis estático de código.
+- Debugging.
+- Refactorización.
+- Verificación de compilaciones.
+- Pipelines automatizados de calidad.
+
+---
+
+## Cloud, infraestructura y automatización
+
+<p>
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare"/>
+  <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflareworkers&logoColor=white" alt="Cloudflare Workers"/>
+  <img src="https://img.shields.io/badge/Cloudflare_R2-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare R2"/>
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+</p>
+
+- Configuración de entornos de desarrollo.
+- Despliegue de aplicaciones web.
+- Infraestructura serverless.
+- Almacenamiento de objetos compatible con S3.
+- Integración continua (CI).
+- Automatización de compilaciones.
+- Automatización de copias de seguridad.
+- Scripts de backup y restauración.
+- Tareas programadas.
+- Verificación de integridad mediante hashes.
+- Configuración de servicios cloud.
+- Gestión de dependencias.
+- Automatización de documentación técnica mediante Python.
 
 ---
 
 # Proyectos destacados
 
-## Nodo — Plataforma de gestión para servicios técnicos
+## 01. Nodo
 
-> **Actualmente en desarrollo**
+### Plataforma de gestión para servicios técnicos
 
-Aplicación web full stack diseñada para digitalizar y centralizar el ciclo completo de trabajo de un servicio técnico, desde la recepción de un dispositivo hasta su diagnóstico, presupuesto, reparación, cobro y entrega.
+> Estado: desarrollo activo.
 
-La plataforma está siendo diseñada con una arquitectura **multiusuario y multi-organización**, permitiendo que diferentes talleres administren sus operaciones y datos de manera independiente.
+Aplicación web full stack diseñada para digitalizar y centralizar el ciclo de trabajo de un servicio técnico, desde la recepción de un dispositivo hasta su diagnóstico, presupuesto, reparación, cobro y entrega.
 
-### Funcionalidades principales
+La plataforma utiliza una arquitectura multiusuario y multi-organización, orientada a permitir que diferentes talleres administren sus operaciones y datos de manera independiente.
 
-* Gestión de organizaciones, usuarios, roles y permisos.
-* Recepción y seguimiento de dispositivos.
-* Administración de clientes y sus equipos.
-* Diagnósticos técnicos.
-* Presupuestos y aprobación de reparaciones.
-* Seguimiento del ciclo completo de órdenes de servicio.
-* Gestión de inventario y repuestos.
-* Alertas y niveles de stock.
-* Historial de estados y trazabilidad.
-* Gestión de cobros y entregas.
-* Portal de seguimiento para clientes.
-* Configuración inicial personalizada por organización.
-* Autenticación y políticas de seguridad.
+### Alcance implementado y en evolución
+
+- Gestión de organizaciones, usuarios, roles y permisos.
+- Configuración inicial por organización.
+- Gestión de clientes.
+- Recepción y registro de dispositivos.
+- Catálogos técnicos dinámicos.
+- Características técnicas según el tipo de dispositivo.
+- Inventario y repuestos.
+- Historial de operaciones.
+- Validaciones y políticas de seguridad.
+- Base transaccional para órdenes de servicio.
+- Asignación de técnicos y registro de tiempos.
+- Gestión de estados de reparación.
+- Diagnósticos, presupuestos y cobros.
+- Entrega de equipos.
+- Portal de seguimiento para clientes.
+
+Las etapas de diagnóstico, presupuesto, consumo de inventario, cobro, entrega y seguimiento se encuentran en distintos niveles de implementación y consolidación.
+
+### Arquitectura
+
+    Presentation
+         ↓
+    Application
+         ↓
+    Domain
+         ↑
+    Infrastructure
+
+Separación de responsabilidades, casos de uso, entidades de dominio, objetos de valor, contratos de repositorio e implementación de operaciones mediante Supabase RPC y PostgreSQL.
 
 ### Stack
 
 <p>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/PL%2FpgSQL-4169E1?style=flat-square" alt="PL/pgSQL"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
+  <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" alt="Zod"/>
+  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest"/>
+  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"/>
 </p>
 
-**Diferencial:** Nodo no está planteado únicamente como un CRUD de reparaciones. El sistema busca representar procesos reales de un servicio técnico, contemplando excepciones, validaciones, responsabilidades, seguridad, historial y experiencia tanto del personal como del cliente.
+**Diferencial:** Nodo no está planteado únicamente como un CRUD de reparaciones. Busca representar procesos reales de un servicio técnico, contemplando excepciones, responsabilidades, estados, restricciones, seguridad y trazabilidad.
 
----
+<a href="https://github.com/ladardrgz/nodo-web-platform">
+  <img src="https://img.shields.io/badge/Repositorio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositorio Nodo"/>
+</a>
 
-## FormoStock — Punto de venta y gestión de inventario
-
-Sistema web orientado a centralizar operaciones comerciales de pequeños negocios mediante herramientas de ventas, inventario, compras y administración de caja.
-
-### Funcionalidades principales
-
-* Registro y seguimiento de ventas.
-* Gestión de productos.
-* Control y actualización de stock.
-* Gestión de proveedores.
-* Compras y órdenes a proveedores.
-* Apertura y arqueo de caja.
-* Múltiples sucursales.
-* Administración de comprobantes.
-* Reportes.
-* Gestión de usuarios, roles y permisos.
-* Trazabilidad de operaciones.
-
-**Diferencial:** diseñado para transformar procesos comerciales manuales en flujos digitales claros y utilizables incluso por usuarios sin conocimientos técnicos.
-
-<a href="https://github.com/ladardrgz/formostock-pos/tree/FormoStock">
-  <img src="https://img.shields.io/badge/Ver_repositorio-181717?style=flat-square&logo=github&logoColor=white" alt="Repositorio FormoStock" />
+<a href="https://nodo-web-platform.vercel.app/">
+  <img src="https://img.shields.io/badge/Demo_de_desarrollo-0A66C2?style=for-the-badge&logo=vercel&logoColor=white" alt="Demo Nodo"/>
 </a>
 
 ---
 
-## BeautySystem — Gestión y comercio electrónico
+## 02. FormoStock
 
-Aplicación web orientada a la comercialización de productos de belleza, combinando funcionalidades de **e-commerce, administración y logística** dentro de un mismo sistema.
+### Punto de venta y gestión de inventario
 
-### Funcionalidades principales
+Sistema web POS orientado a la administración de operaciones comerciales relacionadas con insumos informáticos.
 
-* Dashboard para administradores.
-* Dashboard para clientes.
-* Dashboard para repartidores.
-* Gestión de productos y catálogo.
-* Gestión de clientes.
-* Carrito de compras.
-* Procesamiento y confirmación de pagos.
-* Comprobantes.
-* Gestión y seguimiento de envíos.
-* Blog y administración de contenido.
-* Reportes.
-* Registro y activación de cuentas.
+Fue mi primer proyecto completo de software, abarcando desde el análisis de requisitos hasta el diseño de la base de datos, implementación y validación funcional.
 
-**Diferencial:** integra diferentes perfiles y etapas del proceso comercial dentro de una única aplicación, desde la administración del producto hasta la compra, pago y distribución.
+### Funcionalidades
 
-<a href="https://github.com/ladardrgz/beauty-system">
-  <img src="https://img.shields.io/badge/Ver_repositorio-181717?style=flat-square&logo=github&logoColor=white" alt="Repositorio BeautySystem" />
-</a>
+- Gestión de ventas y productos.
+- Control de inventario.
+- Alertas de stock.
+- Gestión de proveedores.
+- Órdenes de compra.
+- Recepción de mercadería.
+- Registro de devoluciones.
+- Apertura y arqueo de caja.
+- Gestión de clientes y empleados.
+- Comprobantes y reportes.
+- Roles y permisos.
+- Trazabilidad de operaciones.
 
----
-
-## Desarrollo asistido por IA
-
-Integro herramientas de inteligencia artificial como parte de mi flujo de ingeniería para aumentar la productividad y reducir tiempos de iteración, sin delegar la validación técnica ni la toma de decisiones sobre el resultado final.
+### Stack
 
 <p>
-  <img src="https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" />
-  <img src="https://img.shields.io/badge/OpenAI_Codex-000000?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI Codex" />
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
-  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
-  <img src="https://img.shields.io/badge/Lovable-FF6B6B?style=for-the-badge&logoColor=white" alt="Lovable" />
-  <img src="https://img.shields.io/badge/Replit-F26207?style=for-the-badge&logo=replit&logoColor=white" alt="Replit" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap"/>
 </p>
 
-Las utilizo principalmente para:
-* Investigación técnica.
-* Análisis y descomposición de requerimientos.
-* Diseño y optimización de prompts técnicos.
-* Prototipado rápido.
-* Generación y revisión de código.
-* Refactorización.
-* Debugging y análisis de errores.
-* Comparación de alternativas de arquitectura e implementación.
-* Documentación.
-* Automatización de tareas repetitivas.
-* Asistencia durante configuración y despliegue.
+**Diferencial:** transforma procesos comerciales manuales en flujos digitales organizados mediante una base de datos relacional diseñada desde cero.
 
-Trabajo principalmente con **ChatGPT y OpenAI Codex**, complementando el flujo con otras herramientas según las características de cada proyecto.
+<a href="https://github.com/ladardrgz/formostock-pos/tree/FormoStock">
+  <img src="https://img.shields.io/badge/Repositorio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositorio FormoStock"/>
+</a>
+
+---
+
+## 03. BeautySystem
+
+### Gestión comercial y comercio electrónico
+
+Aplicación web para la comercialización de productos de belleza, combinando e-commerce, administración, pagos y logística.
+
+Desarrollada mediante una arquitectura MVC personalizada en PHP, sin depender de un framework de desarrollo.
+
+### Funcionalidades
+
+- Dashboard de administración.
+- Dashboard de clientes.
+- Dashboard de repartidores.
+- Gestión de catálogo y productos.
+- Gestión de clientes.
+- Carrito de compras.
+- Procesamiento de pagos.
+- Integración con Mercado Pago.
+- Recepción de webhooks.
+- Generación de comprobantes PDF.
+- Notificaciones por correo electrónico.
+- Seguimiento de envíos.
+- Blog y administración de contenido.
+- Reportes y auditoría.
+- Registro y activación de cuentas.
+
+### Stack
+
+<p>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP"/>
+  <img src="https://img.shields.io/badge/MVC-34495E?style=flat-square" alt="MVC"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/Mercado_Pago-00B1EA?style=flat-square&logo=mercadopago&logoColor=white" alt="Mercado Pago"/>
+  <img src="https://img.shields.io/badge/PHPMailer-777BB4?style=flat-square" alt="PHPMailer"/>
+  <img src="https://img.shields.io/badge/Dompdf-CC0000?style=flat-square" alt="Dompdf"/>
+  <img src="https://img.shields.io/badge/Composer-885630?style=flat-square&logo=composer&logoColor=white" alt="Composer"/>
+</p>
+
+**Diferencial:** integra distintos actores y etapas del proceso comercial, desde la administración del producto hasta el pago y la distribución.
+
+<a href="https://github.com/ladardrgz/beauty-system/tree/BeautySystem">
+  <img src="https://img.shields.io/badge/Repositorio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositorio BeautySystem"/>
+</a>
+
+---
+
+## 04. ISSRC Web
+
+### Plataforma web institucional
+
+> Estado: demostración funcional.
+
+Plataforma web para el Instituto Superior de Sanidad Prof. Dr. Ramón Carrillo, Fundación HAC.
+
+Centraliza información institucional, oferta académica, orientación para ingresantes, noticias y canales de comunicación.
+
+### Funcionalidades
+
+- Sitio institucional responsive.
+- Gestión de noticias y publicaciones.
+- Oferta académica.
+- Buscador y filtros de contenido.
+- Calendario de actividades.
+- Panel editorial mediante Decap CMS.
+- Flujo editorial basado en GitHub.
+- Autenticación mediante GitHub OAuth.
+- Gestión de medios con Cloudinary.
+- Sitemap, RSS y metadatos.
+- Datos estructurados y SEO técnico.
+- Modo mantenimiento.
+- Pruebas automatizadas.
+- Pipeline de calidad con GitHub Actions.
+- Automatización de backups hacia Cloudflare R2.
+
+### Stack
+
+<p>
+  <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white" alt="Astro"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/Decap_CMS-FF0082?style=flat-square" alt="Decap CMS"/>
+  <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" alt="Cloudinary"/>
+  <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare Workers"/>
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+</p>
+
+**Diferencial:** combina desarrollo web institucional, gestión editorial, infraestructura serverless, automatización y validación de contenido.
+
+La publicación institucional definitiva y la configuración operativa de determinados servicios externos dependen de la aprobación y las cuentas de la institución.
+
+<a href="https://github.com/ladardrgz/issrc-web">
+  <img src="https://img.shields.io/badge/Repositorio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositorio ISSRC"/>
+</a>
+
+<a href="https://issrc-web.ladaergz-dev.workers.dev/">
+  <img src="https://img.shields.io/badge/Demo-0A66C2?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Demo ISSRC"/>
+</a>
+
+---
+
+## 05. FastFoodSystem
+
+### Sistema de gestión gastronómica
+
+Prototipo funcional de una aplicación web orientada a la gestión de negocios gastronómicos.
+
+### Funcionalidades implementadas
+
+- Registro e inicio de sesión.
+- Administración de usuarios.
+- Roles y permisos.
+- Tablas maestras.
+- Paneles diferenciados por tipo de usuario.
+- Separación entre área pública y privada.
+
+### Módulos prototipados
+
+- Ventas.
+- Pedidos.
+- Inventario.
+- Caja.
+- Gestión gastronómica.
+
+<p>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap"/>
+</p>
+
+<a href="https://github.com/ladardrgz/fast-food-system/tree/FastFoodSystem">
+  <img src="https://img.shields.io/badge/Repositorio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositorio FastFoodSystem"/>
+</a>
+
+---
+
+## Otros proyectos web
+
+| Proyecto | Tecnologías | Repositorio |
+|---|---|---|
+| Jack Motos Formosa | Astro, TypeScript, Tailwind CSS | [Ver proyecto](https://github.com/ladardrgz/jack-motos-fsa) |
+| CR Belleza Integral | HTML, JavaScript, Cloudflare | [Ver proyecto](https://github.com/ladardrgz/cr-belleza-integral) |
+| Plena Salud y Belleza | HTML, CSS, JavaScript | [Ver proyecto](https://github.com/ladardrgz/plena-salud-belleza) |
+| Digital Visibility Project | HTML, CSS, JavaScript | [Ver proyecto](https://github.com/ladardrgz/digital_visibility_project) |
+| Portfolio profesional | Astro, TypeScript, CSS | [Ver proyecto](https://github.com/ladardrgz/ladaergz-portfolio) |
 
 ---
 
 ## Tecnologías y herramientas
 
 <details>
-<summary><strong>Ver stack completo</strong></summary>
+<summary><strong>Ver ecosistema tecnológico completo</strong></summary>
 
 <br/>
 
-### Lenguajes
+### Lenguajes de programación y consultas
 
 <p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge" alt="SQL"/>
+  <img src="https://img.shields.io/badge/PL%2FpgSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PL/pgSQL"/>
 </p>
 
-### Frameworks y librerías
+Python aplicado principalmente a scripting y automatización de documentación.
+
+### Marcado, estilos y formatos
 
 <p>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
-  <img src="https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white" alt="Astro" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-  <img src="https://img.shields.io/badge/Inertia.js-9553E9?style=for-the-badge&logoColor=white" alt="Inertia.js" />
-  <img src="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white" alt="jQuery" />
-  <img src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white" alt="Sass" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" alt="JSON"/>
+  <img src="https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white" alt="YAML"/>
+  <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown"/>
+  <img src="https://img.shields.io/badge/XML-005A9C?style=for-the-badge" alt="XML"/>
 </p>
 
-### Runtime
+### Frontend, frameworks y librerías
 
 <p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/Astro-BC52EE?style=for-the-badge&logo=astro&logoColor=white" alt="Astro"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
+  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap"/>
+  <img src="https://img.shields.io/badge/Lucide-F56565?style=for-the-badge" alt="Lucide"/>
 </p>
 
-### Bases de datos y backend
+### Backend y runtime
 
 <p>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP"/>
+  <img src="https://img.shields.io/badge/PDO-777BB4?style=for-the-badge" alt="PDO"/>
+  <img src="https://img.shields.io/badge/PostgREST-4169E1?style=for-the-badge" alt="PostgREST"/>
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/>
 </p>
 
-### Infraestructura y despliegue
+### Bases de datos
 
 <p>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Nextcloud-0082C9?style=for-the-badge&logo=nextcloud&logoColor=white" alt="Nextcloud" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/MySQL_Workbench-00758F?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL Workbench"/>
 </p>
 
-### Control de versiones y desarrollo
+### CMS y gestión de contenido
 
 <p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" alt="XAMPP" />
-  <img src="https://img.shields.io/badge/NPM-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="NPM" />
-  <img src="https://img.shields.io/badge/Composer-885630?style=for-the-badge&logo=composer&logoColor=white" alt="Composer" />
+  <img src="https://img.shields.io/badge/Decap_CMS-FF0082?style=for-the-badge" alt="Decap CMS"/>
+  <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Cloudinary"/>
+</p>
+
+### Testing, validación y calidad
+
+<p>
+  <img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="Vitest"/>
+  <img src="https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white" alt="Zod"/>
+  <img src="https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white" alt="ESLint"/>
+  <img src="https://img.shields.io/badge/Node.js_Test_Runner-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js Test Runner"/>
+</p>
+
+### Cloud e infraestructura
+
+<p>
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare"/>
+  <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflareworkers&logoColor=white" alt="Cloudflare Workers"/>
+  <img src="https://img.shields.io/badge/Cloudflare_R2-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare R2"/>
+  <img src="https://img.shields.io/badge/Wrangler-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Wrangler"/>
+  <img src="https://img.shields.io/badge/S3_Compatible_API-569A31?style=for-the-badge" alt="S3 API"/>
+</p>
+
+### Control de versiones y automatización
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
+  <img src="https://img.shields.io/badge/NPM-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="NPM"/>
+  <img src="https://img.shields.io/badge/Composer-885630?style=for-the-badge&logo=composer&logoColor=white" alt="Composer"/>
+  <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" alt="XAMPP"/>
+</p>
+
+### Tecnologías complementarias
+
+Herramientas y tecnologías de mi ecosistema de aprendizaje y desarrollo, no necesariamente utilizadas en todos mis repositorios públicos.
+
+<p>
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel"/>
+  <img src="https://img.shields.io/badge/Inertia.js-9553E9?style=for-the-badge" alt="Inertia.js"/>
+  <img src="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white" alt="jQuery"/>
+  <img src="https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white" alt="Sass"/>
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/Nextcloud-0082C9?style=for-the-badge&logo=nextcloud&logoColor=white" alt="Nextcloud"/>
 </p>
 
 ### Terminal y línea de comandos
 
 <p>
-  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell" />
-  <img src="https://img.shields.io/badge/Windows_Terminal-4D4D4D?style=for-the-badge&logo=windowsterminal&logoColor=white" alt="Windows Terminal" />
-  <img src="https://img.shields.io/badge/CMD-000000?style=for-the-badge&logo=windows&logoColor=white" alt="CMD" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge" alt="PowerShell"/>
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash"/>
+  <img src="https://img.shields.io/badge/Windows_Terminal-4D4D4D?style=for-the-badge" alt="Windows Terminal"/>
+  <img src="https://img.shields.io/badge/CMD-000000?style=for-the-badge" alt="CMD"/>
 </p>
 
 ### Sistemas operativos
 
 <p>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu" />
-  <img src="https://img.shields.io/badge/Ubuntu_Server-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu Server" />
-  <img src="https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white" alt="Fedora" />
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" />
-  <img src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
+  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu"/>
+  <img src="https://img.shields.io/badge/Ubuntu_Server-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu Server"/>
+  <img src="https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white" alt="Fedora"/>
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux"/>
+  <img src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge" alt="Windows"/>
 </p>
 
 ### IDEs y editores
 
 <p>
-  <img src="https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
-  <img src="https://img.shields.io/badge/Sublime_Text-FF9800?style=for-the-badge&logo=sublimetext&logoColor=white" alt="Sublime Text" />
-  <img src="https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white" alt="PyCharm" />
+  <img src="https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge" alt="Visual Studio Code"/>
+  <img src="https://img.shields.io/badge/Sublime_Text-FF9800?style=for-the-badge&logo=sublimetext&logoColor=white" alt="Sublime Text"/>
+  <img src="https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white" alt="PyCharm"/>
 </p>
 
 ### Organización y productividad
 
 <p>
-  <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Notion" />
-  <img src="https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white" alt="Trello" />
-  <img src="https://img.shields.io/badge/ClickUp-7B68EE?style=for-the-badge&logo=clickup&logoColor=white" alt="ClickUp" />
+  <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Notion"/>
+  <img src="https://img.shields.io/badge/Trello-0052CC?style=for-the-badge&logo=trello&logoColor=white" alt="Trello"/>
+  <img src="https://img.shields.io/badge/ClickUp-7B68EE?style=for-the-badge&logo=clickup&logoColor=white" alt="ClickUp"/>
 </p>
 
 </details>
 
 ---
 
-## Cómo trabajo
+## Desarrollo asistido por inteligencia artificial
 
-Mi proceso parte de comprender el problema antes de implementar una solución.
+Integro herramientas de inteligencia artificial como parte de mi flujo de ingeniería para aumentar la productividad, explorar alternativas y reducir tiempos de iteración, sin delegar la validación técnica ni la responsabilidad sobre el resultado final.
 
-**1. Análisis**
-Identifico necesidades, actores, reglas de negocio, casos límite y restricciones.
+<p>
+  <img src="https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT"/>
+  <img src="https://img.shields.io/badge/OpenAI_Codex-000000?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI Codex"/>
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude"/>
+  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"/>
+  <img src="https://img.shields.io/badge/Lovable-FF6B6B?style=for-the-badge" alt="Lovable"/>
+  <img src="https://img.shields.io/badge/Replit-F26207?style=for-the-badge&logo=replit&logoColor=white" alt="Replit"/>
+</p>
 
-**2. Diseño**
-Defino flujos de usuario, interfaz, estructura de datos y responsabilidades del sistema.
+### Aplicaciones dentro de mi flujo de desarrollo
 
-**3. Arquitectura**
-Selecciono tecnologías según el contexto y organizo frontend, backend, datos, autenticación y servicios.
+- Investigación técnica.
+- Análisis de requerimientos.
+- Descomposición de problemas complejos.
+- Diseño y optimización de prompts técnicos.
+- Contextualización de proyectos mediante documentación.
+- Prototipado rápido.
+- Generación y revisión de código.
+- Análisis de arquitecturas.
+- Refactorización.
+- Debugging.
+- Generación y revisión de pruebas.
+- Documentación técnica.
+- Automatización de tareas repetitivas.
+- Asistencia durante configuración y despliegue.
 
-**4. Implementación**
-Desarrollo de forma progresiva, priorizando componentes reutilizables, validaciones y consistencia.
+Trabajo principalmente con ChatGPT y OpenAI Codex, complementando el flujo con otras herramientas según las características de cada proyecto.
 
-**5. Validación**
-Compruebo no solamente el flujo esperado, sino también errores, permisos, estados inválidos y situaciones excepcionales.
+La inteligencia artificial es una herramienta dentro del proceso de desarrollo, no un reemplazo del razonamiento, la comprensión técnica ni la validación del software.
 
-**6. Despliegue e iteración**
-Versiono los cambios, configuro el entorno de ejecución y continúo refinando la solución a partir de pruebas y nuevas necesidades.
+---
+
+## Mi proceso de desarrollo
+
+### 01. Análisis
+
+Identifico necesidades, actores, reglas de negocio, restricciones, casos límite y objetivos del sistema.
+
+### 02. Diseño
+
+Defino interfaces, flujos de usuario, modelos de datos y responsabilidades.
+
+### 03. Arquitectura
+
+Selecciono tecnologías según el contexto y organizo las responsabilidades de frontend, backend, datos, autenticación y servicios externos.
+
+### 04. Implementación
+
+Desarrollo progresivamente, priorizando la consistencia, modularidad, reutilización y claridad del código.
+
+### 05. Validación
+
+Compruebo no solamente el flujo esperado, sino también los errores, estados inválidos, permisos, excepciones y restricciones.
+
+### 06. Seguridad
+
+Reviso el acceso a los datos, las validaciones, las operaciones sensibles y los límites de responsabilidad de cada usuario.
+
+### 07. Despliegue
+
+Configuro el entorno de ejecución, las dependencias y los servicios necesarios para publicar la aplicación.
+
+### 08. Documentación e iteración
+
+Registro las decisiones técnicas, versiono los cambios y continúo refinando la solución según las necesidades del proyecto.
+
+---
+
+## Áreas de interés y aprendizaje
+
+- Backend Engineering.
+- Software Architecture.
+- Clean Architecture.
+- Domain-Driven Design.
+- SOLID Principles.
+- REST API Design.
+- OpenAPI y Swagger.
+- End-to-End Testing.
+- DevOps y CI/CD.
+- Cloud Computing.
+- Ciberseguridad.
+- OWASP Top 10.
+- WebSockets.
+- Sistemas distribuidos.
+- Aplicaciones móviles.
+- Automatización de procesos.
+- Inteligencia artificial aplicada al desarrollo de software.
 
 ---
 
 ## Objetivo profesional
 
-Busco mi primera experiencia profesional dentro de un equipo de desarrollo donde pueda **aportar capacidad de análisis y construcción de software mientras continúo creciendo técnicamente**.
+Busco mi primera experiencia profesional dentro de un equipo de desarrollo donde pueda aportar capacidad de análisis, resolución de problemas y construcción de software mientras continúo creciendo técnicamente.
 
-Me interesan especialmente oportunidades relacionadas con:
+Me interesan especialmente los proyectos relacionados con:
 
-`Full Stack Development` · `Backend` · `Web Applications` · `SaaS` · `Business Software`
+`Full Stack Development` · `Backend Engineering` · `Software Development` · `Web Applications` · `Business Software` · `SaaS` · `Database Development` · `Process Automation`
 
 ---
+
+<div align="center">
+
+### Una funcionalidad es solo el comienzo.
+
+Mi trabajo es diseñar todo lo que viene después.
+
+<br/>
+
+<a href="https://github.com/ladardrgz?tab=repositories">
+  <img src="https://img.shields.io/badge/Explorar_mis_repositorios-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explorar repositorios"/>
+</a>
+
+<br/><br/>
+
+**Lada Elizabet Rodriguez**
+
+Software Developer | Argentina
+
+</div>
 
 ## Contacto
 

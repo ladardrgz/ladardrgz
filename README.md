@@ -192,16 +192,16 @@ Aplico diferentes paradigmas y enfoques según las necesidades de cada proyecto:
 
 | Servicio | Aplicación |
 |---|---|
-| <img src="https://img.shields.io/badge/Supabase_Data_API_%2F_PostgREST-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase Data API / PostgREST"/> | Operaciones sobre bases de datos |
-| <img src="https://img.shields.io/badge/Supabase_RPC-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase RPC"/> | Ejecución de funciones de PostgreSQL |
+| <img src="assets/badges/supabase-data-api-postgrest-3fcf8e-flat-square.svg" alt="Supabase Data API / PostgREST"/> | Operaciones sobre bases de datos |
+| <img src="assets/badges/supabase-rpc-3fcf8e-flat-square.svg" alt="Supabase RPC"/> | Ejecución de funciones de PostgreSQL |
 | <img src="https://img.shields.io/badge/Supabase_Auth-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase Auth"/> | Autenticación y sesiones |
-| <img src="https://img.shields.io/badge/Mercado_Pago_API_y_SDK-00B1EA?style=flat-square&logo=mercadopago&logoColor=white" alt="Mercado Pago API y SDK"/> | Procesamiento de pagos |
-| <img src="https://img.shields.io/badge/Mercado_Pago_Webhooks-00B1EA?style=flat-square&logo=mercadopago&logoColor=white" alt="Mercado Pago Webhooks"/> | Notificaciones de operaciones |
+| <img src="assets/badges/mercado-pago-api-sdk-00b1ea-flat-square.svg" alt="Mercado Pago API y SDK"/> | Procesamiento de pagos |
+| <img src="assets/badges/mercado-pago-webhooks-00b1ea-flat-square.svg" alt="Mercado Pago Webhooks"/> | Notificaciones de operaciones |
 | <img src="https://img.shields.io/badge/GitHub_OAuth-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub OAuth"/> | Autenticación editorial |
 | <img src="https://img.shields.io/badge/Google_OAuth-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google OAuth"/> | Integración de autenticación en desarrollo |
 | <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white" alt="Cloudinary"/> | Administración de recursos multimedia |
-| <img src="https://img.shields.io/badge/Cloudflare_R2_%2F_S3_API-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare R2 / S3 API"/> | Almacenamiento y backups |
-| <img src="https://img.shields.io/badge/Resend_API-000000?style=flat-square&logo=resend&logoColor=white" alt="Resend API"/> | Notificaciones por correo |
+| <img src="assets/badges/cloudflare-r2-s3-api-f38020-flat-square.svg" alt="Cloudflare R2 / S3 API"/> | Almacenamiento y backups |
+| <img src="assets/badges/resend-api-000000-flat-square.svg" alt="Resend API"/> | Notificaciones por correo |
 | <img src="assets/badges/phpmailer-777bb4-flat-square.svg" alt="PHPMailer"/> | Envío de correos electrónicos |
 | <img src="assets/badges/dompdf-cc0000-flat-square.svg" alt="Dompdf"/> | Generación de comprobantes PDF |
 
